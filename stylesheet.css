@@ -1,0 +1,66 @@
+body {
+    background-color: green;
+    
+}
+
+
+.timer button {
+    width: 70px;
+    background-color: purple;
+    color: yellow;
+    border-radius: 5px;
+}
+
+
+.timer p {
+color: yellowgreen;
+border-width: 2px;
+border-color: darkgreen;
+border-style: double;
+padding: 2px;
+}
+
+
+.timer {
+width: 5%;
+text-align: center;
+float: left;
+}
+
+
+.clearfix {
+    clear: both;
+}
+
+
+button {
+    width: 30%;
+    background-color: yellow;
+    color: orange;
+    border-radius: 10px;
+    border-color: orange;
+}
+
+.modal {
+    position: fixed;
+    z-index: 1;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.9);
+    display: none;
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    text-align: center;
+    padding: 10px;
+    border-color: green;
+    border-width: 2px;
+    border-style: solid;
+    background-color: purple;
+}
